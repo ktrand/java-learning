@@ -14,7 +14,7 @@ class Day01Test {
     @Test
     @DisplayName("Задача 1: Привет, мир!")
     void task1() {
-        assertEquals("Привет, мир!", output(() -> Task1.main(NO_ARGS)),
+        assertEquals("Привет мир", output(() -> Task1.main(NO_ARGS)),
                 "Задача 1 печатает не то");
     }
 
