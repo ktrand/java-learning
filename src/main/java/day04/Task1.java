@@ -1,8 +1,15 @@
 package day04;
 
+import java.util.Scanner;
+
 public class Task1 {
 
     public static void main(String[] args) {
-        // Задача 1. Знакомство: спроси имя и поздоровайся (см. урок)
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("Как тебя зовут?");
+        String name = scanner.nextLine();
+
+        System.out.println("Привет, " + name + "!");
     }
 }

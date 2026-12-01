@@ -1,41 +1,31 @@
 package sandbox;
 
+import java.util.Scanner;
+
 public class Playground {
 
     public static void main(String[] args) {
-        System.out.println("Привет мир!");
-        System.out.println("Первая строка");
-        System.out.println("вторая строка");
-        System.out.print("раз ");
-        System.out.print("два ");
-        System.out.print("три ");
-        System.out.println();
-        System.out.println("после пустой строки");
-        System.out.println("2+2");
-        System.out.println(2+2);
-        System.out.println(42);
-        System.out.println(7*8);
-        System.out.println(2+3*4);
-        System.out.println((2+3)*4);
-        System.out.println(10/3);
-        System.out.println(10.0/3);
-        System.out.println("Итого: "+ 270);
-        System.out.println("Кофе"+""+"с молоком");
-        System.out.println("Сумма: " + 2+2);
-        System.out.println("Сумма: " + (2+2));
-        System.out.println(2+2+ "Рубля");
-        System.out.println("ОН сказал: \"Привет!\"");
-        System.out.println("C:\\projects\\java");
-        System.out.println("строка 1\nСтрока 2");
-        System.out.println("Кофе\t150");
-        System.out.println("""
-                 Меню:
-                  Кофе - 150
-                  чай - 90""");
+        Scanner scanner = new Scanner(System.in);
 
-        System.out.println("Privet");
+        System.out.println("Как тебя зовут?");
+        String name = scanner.nextLine();
 
+        System.out.println("Привет, " + name + "!");
 
+        scanner = new Scanner(System.in);
+        System.out.println("Введи два числа:");
+        int a = scanner.nextInt();
+        int b = scanner.nextInt();
+        System.out.println("Сумма: " + (a + b));
+
+        scanner = new Scanner(System.in);
+
+        System.out.println("Длина комнаты, м:");
+        double length = scanner.nextDouble();
+        System.out.println("Ширина комнаты, м:");
+        double width = scanner.nextDouble();
+
+        double area = length * width;
+        System.out.println("Площадь: " + area + " кв. м");
     }
 }
-
